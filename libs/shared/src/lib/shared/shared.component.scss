@@ -1,0 +1,7 @@
+@reference "#theme.css";
+
+:host {
+  @apply block;
+
+  @apply bg-purple-500 text-white text-2xl;
+}
