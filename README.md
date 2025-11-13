@@ -2,7 +2,7 @@
 
 When `@reference '#theme.css';` is used in a scss file.
 
-Then the hot reload is broken for stylesheet is broken and does not update the screen.
+Then the hot reload is broken for stylesheets.
 
 ```shell
 npm install --force 
